@@ -14,12 +14,7 @@
       "url": "https://api.socialscrape.dev/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "openid",
-          "profile",
-          "email",
-          "offline_access"
-        ]
+        "scopes": ["openid", "profile", "email", "offline_access"]
       }
     }
   ]
